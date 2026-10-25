@@ -4,7 +4,7 @@ LungSound AI er et undervisningsprosjekt som undersøker om maskinlæring kan sk
 
 ## Problemstilling
 
-Hvor nøyaktig kan maskinlæringsmodeller skille mellom normale og unormale lungelyder fra en klinisk treningsdukke?
+Kan en enkel maskinlæringsmodell skille mellom normale og unormale lungelyder basert på MFCC-egenskaper fra lydopptak?
 
 ## Datasett
 
