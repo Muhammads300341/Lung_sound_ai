@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="600" viewBox="0 0 760 600" role="img" aria-labelledby="title desc">
+  <title id="title">Forvekslingsmatrise for lungelydmodellen</title>
+  <desc id="desc">Syv normale lyder ble klassifisert som normale, fem normale som unormale, null unormale som normale og trettiåtte unormale som unormale.</desc>
+  <rect width="760" height="600" fill="#ffffff"/>
+  <text x="430" y="42" text-anchor="middle" font-family="Arial, sans-serif" font-size="25" fill="#17212b">Testprediksjoner fra 5-delt kryssvalidering</text>
+  <text x="430" y="585" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" fill="#17212b">Modellens svar</text>
+  <text x="28" y="325" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" fill="#17212b" transform="rotate(-90 28 325)">Riktig klasse</text>
+  <text x="310" y="78" text-anchor="middle" font-family="Arial, sans-serif" font-size="19" fill="#17212b">Normal</text>
+  <text x="540" y="78" text-anchor="middle" font-family="Arial, sans-serif" font-size="19" fill="#17212b">Unormal</text>
+  <text x="166" y="230" text-anchor="end" font-family="Arial, sans-serif" font-size="19" fill="#17212b">Normal</text>
+  <text x="166" y="460" text-anchor="end" font-family="Arial, sans-serif" font-size="19" fill="#17212b">Unormal</text>
+  <rect x="195" y="95" width="230" height="230" fill="#c8dded" stroke="#ffffff" stroke-width="3"/>
+  <rect x="425" y="95" width="230" height="230" fill="#d9e8f2" stroke="#ffffff" stroke-width="3"/>
+  <rect x="195" y="325" width="230" height="230" fill="#f5f9fc" stroke="#ffffff" stroke-width="3"/>
+  <rect x="425" y="325" width="230" height="230" fill="#123f79" stroke="#ffffff" stroke-width="3"/>
+  <text x="310" y="220" text-anchor="middle" font-family="Arial, sans-serif" font-size="34" font-weight="bold" fill="#123f79">7</text>
+  <text x="540" y="220" text-anchor="middle" font-family="Arial, sans-serif" font-size="34" font-weight="bold" fill="#123f79">5</text>
+  <text x="310" y="450" text-anchor="middle" font-family="Arial, sans-serif" font-size="34" font-weight="bold" fill="#123f79">0</text>
+  <text x="540" y="450" text-anchor="middle" font-family="Arial, sans-serif" font-size="34" font-weight="bold" fill="#ffffff">38</text>
+</svg>
